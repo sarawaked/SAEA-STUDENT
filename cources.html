@@ -1,0 +1,418 @@
+<!DOCTYPE HTML>
+<html lang="ar" dir="rtl">
+    <head>
+        <title>الكورسات | معهد التدريب</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/cources.css" />
+        <link rel="stylesheet" href="components/navbar.css">
+        <link rel="stylesheet" href="components/footer.css">
+    </head>
+    <body class="landing is-preload">
+        <div id="page-wrapper">
+            <!-- Navbar Component -->
+            <div id="navbar-placeholder"></div>
+        
+            <!-- Courses -->
+                <section id="cources" class="container">
+                    <header class="major" data-aos="fade-up">
+                        <h2>استعرض كورساتنا المتنوعة</h2>
+                        <p>انتقِ من بين أكثر من 30 كورس متخصص في البرمجة والتقنية والمحاسبة واللغات</p>
+                    </header>
+
+                    <div class="filter-section" data-aos="fade-up" data-aos-delay="100">
+                        <div class="filter-bar">
+                            <div class="filters">
+                                <button class="filter-button active" data-category="all">
+                                    <i class="fas fa-th"></i> الكل
+                                </button>
+                                <button class="filter-button" data-category="برمجية">
+                                    <i class="fas fa-code"></i> برمجية
+                                </button>
+                                <button class="filter-button" data-category="تقنية">
+                                    <i class="fas fa-laptop"></i> تقنية
+                                </button>
+                                <button class="filter-button" data-category="محاسبة">
+                                    <i class="fas fa-calculator"></i> محاسبة
+                                </button>
+                                <button class="filter-button" data-category="لغات">
+                                    <i class="fas fa-language"></i> لغات
+                                </button>
+                            </div>
+                        </div>
+                        <div class="search-wrap">
+                            <span class="icon solid fa-search"></span>
+                            <input id="course-search" type="search" placeholder="ابحث في الكورسات بالاسم أو الوصف" />
+                        </div>
+                    </div>
+
+                    <!-- Programming Courses Section -->
+                    <div class="category-section" data-category="برمجية">
+                        <h3 class="category-header" data-aos="fade-right">
+                            <i class="fas fa-code"></i> كورسات برمجية
+                        </h3>
+                        <div class="courses-grid">
+                            <article class="course-card" data-category="برمجية" data-aos="zoom-in" data-aos-delay="50">
+                                <div class="course-badge">برمجية</div>
+                                <span class="course-label"><i class="fas fa-code"></i></span>
+                                <h3>تطوير ويب Full Stack</h3>
+                                <p>دورة شاملة لتعلم HTML، CSS، JavaScript، React و Node.js مع مشاريع حقيقية.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 12 أسبوع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 950$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="برمجية" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="course-badge">برمجية</div>
+                                <span class="course-label"><i class="fas fa-terminal"></i></span>
+                                <h3>بايثون للمبتدئين</h3>
+                                <p>ابدأ رحلة البرمجة مع بايثون وتعلم أساسيات الخوارزميات وتحليل البيانات.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 7 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 430$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="برمجية" data-aos="zoom-in" data-aos-delay="150">
+                                <div class="course-badge">برمجية</div>
+                                <span class="course-label"><i class="fas fa-mobile-alt"></i></span>
+                                <h3>تطوير تطبيقات أندرويد</h3>
+                                <p>تعلم بناء تطبيقات أندرويد حديثة باستخدام Kotlin وتصميم واجهات المستخدم.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 11 أسبوع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 920$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Technical Courses Section -->
+                    <div class="category-section" data-category="تقنية">
+                        <h3 class="category-header" data-aos="fade-right">
+                            <i class="fas fa-laptop"></i> كورسات تقنية
+                        </h3>
+                        <div class="courses-grid">
+                            <article class="course-card" data-category="تقنية" data-aos="zoom-in" data-aos-delay="50">
+                                <div class="course-badge">تقنية</div>
+                                <span class="course-label"><i class="fas fa-laptop"></i></span>
+                                <h3>إدارة الشبكات والبنية التحتية</h3>
+                                <p>تعلم تصميم الشبكات، أجهزة الراوتر والسويتش، ونشر الخدمات في بيئة العمل.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 10 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 780$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="تقنية" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="course-badge">تقنية</div>
+                                <span class="course-label"><i class="fas fa-shield-alt"></i></span>
+                                <h3>الأمن السيبراني وحماية المعلومات</h3>
+                                <p>دورة متقدمة في حماية البيانات، اختبارات الاختراق، وإدارة مخاطر الأمن.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 9 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 860$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="تقنية" data-aos="zoom-in" data-aos-delay="150">
+                                <div class="course-badge">تقنية</div>
+                                <span class="course-label"><i class="fas fa-cogs"></i></span>
+                                <h3>سحابة وخدمات AWS</h3>
+                                <p>أساسيات الخدمات السحابية مع AWS، نشر الخوادم، والتشغيل الآلي للبنية التحتية.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 8 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 810$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Accounting Courses Section -->
+                    <div class="category-section" data-category="محاسبة">
+                        <h3 class="category-header" data-aos="fade-right">
+                            <i class="fas fa-calculator"></i> كورسات محاسبة
+                        </h3>
+                        <div class="courses-grid">
+                            <article class="course-card" data-category="محاسبة" data-aos="zoom-in" data-aos-delay="50">
+                                <div class="course-badge">محاسبة</div>
+                                <span class="course-label"><i class="fas fa-calculator"></i></span>
+                                <h3>المحاسبة المالية للمؤسسات</h3>
+                                <p>دورة احترافية في أساسيات المحاسبة، القوائم المالية، والموازنة للأعمال.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 8 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 620$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="محاسبة" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="course-badge">محاسبة</div>
+                                <span class="course-label"><i class="fas fa-file-invoice-dollar"></i></span>
+                                <h3>Excel للمحاسبين</h3>
+                                <p>تحكم في القوائم المالية، الجداول المحورية، والتقارير المتقدمة باستخدام Excel.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 4 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 240$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Languages Courses Section -->
+                    <div class="category-section" data-category="لغات">
+                        <h3 class="category-header" data-aos="fade-right">
+                            <i class="fas fa-language"></i> كورسات لغات
+                        </h3>
+                        <div class="courses-grid">
+                            <article class="course-card" data-category="لغات" data-aos="zoom-in" data-aos-delay="50">
+                                <div class="course-badge">لغات</div>
+                                <span class="course-label"><i class="fas fa-language"></i></span>
+                                <h3>اللغة الإنجليزية المهنية</h3>
+                                <p>برنامج تفاعلي لتطوير المهارات اللغوية في بيئة العمل والمقابلات المهنية.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 6 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 360$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="لغات" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="course-badge">لغات</div>
+                                <span class="course-label"><i class="fas fa-comments"></i></span>
+                                <h3>اللغة الفرنسية للأعمال</h3>
+                                <p>طور مهاراتك في الفرنسية للتواصل المهني وكتابة البريد الإلكتروني الرسمي.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 6 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 410$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+
+                            <article class="course-card" data-category="لغات" data-aos="zoom-in" data-aos-delay="150">
+                                <div class="course-badge">لغات</div>
+                                <span class="course-label"><i class="fas fa-globe"></i></span>
+                                <h3>اللغة التركية للسفر والعمل</h3>
+                                <p>برنامج مكثف لتعلم التعبيرات اليومية والمحادثات المهنية باللغة التركية.</p>
+                                <div class="course-meta">
+                                    <span><i class="fas fa-clock"></i> 5 أسابيع</span>
+                                    <span><i class="fas fa-dollar-sign"></i> 390$</span>
+                                </div>
+                                <a href="#contact" class="course-action">انضم الآن</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div id="courses-empty" class="empty-message">لم يتم العثور على كورسات مناسبة، جرّب بحث أو فلترة أخرى.</div>
+                </section>
+
+            <!-- Features -->
+                <section class="container secondary-features">
+                    <div class="row">
+                        <div class="col-4 col-12-narrower feature-box">
+                            <i class="fas fa-project-diagram"></i>
+                            <h3>مشاريع حقيقية</h3>
+                            <p>كل كورس يضمن مشروع عملي لتطبيق المهارات والحصول على محفظة أعمال قوية.</p>
+                        </div>
+                        <div class="col-4 col-12-narrower feature-box">
+                            <i class="fas fa-user-tie"></i>
+                            <h3>مدربون معتمدون</h3>
+                            <p>مدربون محترفون يقدمون إرشادًا مباشرًا ودعمًا في كل خطوة من التدريب.</p>
+                        </div>
+                        <div class="col-4 col-12-narrower feature-box">
+                            <i class="fas fa-award"></i>
+                            <h3>شهادة معتمدة</h3>
+                            <p>الحصول على شهادة موثوقة تدعم دخولك سوق العمل أو التقدم في مسارك المهني.</p>
+                        </div>
+                    </div>
+                </section>
+
+            <!-- Footer -->
+            <div id="foote-placeholder"></div>
+
+        </div>
+
+        <!-- Scripts -->
+            <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.dropotron.min.js"></script>
+            <script src="assets/js/jquery.scrollex.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+            <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+            <script>
+                // Load navbar and footer components
+                async function loadComponents() {
+                    const components = [
+                        { id: 'navbar-placeholder', url: 'components/navbar.html' },
+                        { id: 'foote-placeholder', url: 'components/foote.html' }
+                    ];
+
+                    const promises = components.map(async (comp) => {
+                        try {
+                            const response = await fetch(comp.url);
+                            if (!response.ok) throw new Error(`Failed to load ${comp.url}`);
+                            const html = await response.text();
+                            const element = document.getElementById(comp.id);
+                            if (element) element.innerHTML = html;
+                        } catch (error) {
+                            console.error("خطأ في تحميل المكون:", error);
+                        }
+                    });
+
+                    await Promise.all(promises);
+                    
+                    // Initialize navbar scroll effect after loading
+                    initNavbarScroll();
+                    initTemplateScripts();
+                }
+
+                // Navbar scroll effect
+                function initNavbarScroll() {
+                    const header = document.getElementById('header');
+                    if (!header) return;
+                    
+                    const threshold = 100;
+                    function onScroll() {
+                        if (window.scrollY > threshold) {
+                            header.classList.add('scrolled');
+                        } else {
+                            header.classList.remove('scrolled');
+                        }
+                    }
+                    window.addEventListener('scroll', onScroll);
+                    onScroll();
+                }
+
+                // Template initialization
+                function initTemplateScripts() {
+                    var $window = $(window),
+                        $body = $('body'),
+                        $header = $('#header');
+
+                    if (typeof breakpoints === 'function') {
+                        breakpoints({
+                            wide:      ( '1281px',  '1680px' ),
+                            normal:    ( '981px',   '1280px' ),
+                            narrow:    ( '737px',   '980px'  ),
+                            narrower:  ( '737px',   '840px'  ),
+                            mobile:    ( '481px',   '736px'  ),
+                            mobilep:   ( null,      '480px'  )
+                        });
+                    }
+
+                    window.setTimeout(function() {
+                        $body.removeClass('is-preload');
+                    }, 100);
+
+                    if ($.fn.dropotron) {
+                        $('#nav > ul').dropotron({
+                            alignment: 'right'
+                        });
+                    }
+
+                    $('<div id="navButton"><a href="#navPanel" class="toggle"></a></div>').appendTo($body);
+
+                    if ($.fn.panel) {
+                        $('<div id="navPanel"><nav>' + $('#nav').navList() + '</nav></div>')
+                            .appendTo($body)
+                            .panel({
+                                delay: 500,
+                                hideOnClick: true,
+                                hideOnSwipe: true,
+                                resetScroll: true,
+                                resetForms: true,
+                                side: 'left',
+                                target: $body,
+                                visibleClass: 'navPanel-visible'
+                            });
+                    }
+                }
+
+                // Load components and initialize
+                document.addEventListener('DOMContentLoaded', loadComponents);
+
+                // Initialize AOS
+                AOS.init({
+                    duration: 1000,
+                    once: false,
+                    mirror: true,
+                    offset: 100
+                });
+
+                document.addEventListener('DOMContentLoaded', function() {
+                    const buttons = document.querySelectorAll('.filter-button');
+                    const searchInput = document.getElementById('course-search');
+                    const cards = document.querySelectorAll('.course-card');
+                    const categorySections = document.querySelectorAll('.category-section');
+                    const emptyMessage = document.getElementById('courses-empty');
+
+                    function updateFilterState(selectedCategory) {
+                        buttons.forEach(btn => {
+                            btn.classList.toggle('active', btn.dataset.category === selectedCategory);
+                        });
+                    }
+
+                    function filterCourses() {
+                        const query = searchInput.value.trim().toLowerCase();
+                        const activeButton = document.querySelector('.filter-button.active');
+                        const category = activeButton ? activeButton.dataset.category : 'all';
+                        let visibleCount = 0;
+                        let visibleSections = new Set();
+
+                        cards.forEach(card => {
+                            const cardCategory = card.dataset.category;
+                            const title = card.querySelector('h3').textContent.toLowerCase();
+                            const description = card.querySelector('p').textContent.toLowerCase();
+                            const categoryMatch = category === 'all' || cardCategory === category;
+                            const textMatch = title.includes(query) || description.includes(query) || cardCategory.includes(query);
+                            const show = categoryMatch && textMatch;
+
+                            card.style.display = show ? 'flex' : 'none';
+                            if (show) {
+                                visibleCount += 1;
+                                visibleSections.add(cardCategory);
+                            }
+                        });
+
+                        // Show/hide category sections
+                        categorySections.forEach(section => {
+                            const cardsInSection = Array.from(section.querySelectorAll('.course-card'));
+                            const hasVisibleCards = cardsInSection.some(card => card.style.display !== 'none');
+                            section.style.display = hasVisibleCards ? 'block' : 'none';
+                        });
+
+                        emptyMessage.style.display = visibleCount === 0 ? 'block' : 'none';
+                        
+                        // Refresh AOS
+                        setTimeout(() => {
+                            AOS.refresh();
+                        }, 100);
+                    }
+
+                    buttons.forEach(button => {
+                        button.addEventListener('click', function() {
+                            updateFilterState(this.dataset.category);
+                            filterCourses();
+                        });
+                    });
+
+                    searchInput.addEventListener('input', filterCourses);
+
+                    // Initial filter state
+                    filterCourses();
+                });
+            </script>
+    </body>
+</html>
